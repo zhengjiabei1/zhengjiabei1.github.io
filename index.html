@@ -513,14 +513,6 @@
         .photo-card:nth-child(4) { margin-top: .3rem; }
         .photo-card:nth-child(5) { margin-top: 1.5rem; }
 
-        @media (max-width: 650px) {
-            .photo-card { width: 110px; height: 150px; }
-            .photo-card:nth-child(1) { margin-top: 1rem; }
-            .photo-card:nth-child(2) { margin-top: .3rem; }
-            .photo-card:nth-child(3) { margin-top: .9rem; }
-            .photo-card:nth-child(4) { margin-top: .1rem; }
-            .photo-card:nth-child(5) { margin-top: .7rem; }
-        }
 
         /* ── Footer ── */
         footer {
@@ -543,20 +535,22 @@
             .header-info h1 { font-size: 1.3rem; }
             .header-info .affil { font-size: .82rem; }
             .research-grid { grid-template-columns: 1fr; }
-            .titem { flex-direction: column; gap: .5rem; }
-            .titem .tbody .tdate { float: none; display: block; margin: 0 0 .2rem; }
-            nav a { margin: 0; font-size: .82rem; }
-            nav { padding: 0 .9rem; gap: .9rem; justify-content: flex-start; }
-            .pub-item { flex-direction: column; gap: .6rem; }
-            .pub-item .pub-thumb { width: 100%; height: 120px; }
-            .pub-item .pub-thumb img { object-position: top center; }
-            .pub-item .pub-thumb img.thumb-art { object-position: center; }
-            .pub-links a { min-height: 44px; }
+            .titem { flex-direction: row; gap: .8rem; align-items: flex-start; }
+            .titem .tlogo { width: 42px; height: 42px; }
+            .titem .tbody .tdate { float: none; display: block; margin: 0 0 .15rem; font-size: .78rem; }
+            nav a { margin: 0; font-size: .78rem; }
+            nav { padding: 0 .6rem; gap: .5rem; justify-content: flex-start; }
+            .pub-item { flex-direction: column; gap: .55rem; padding: .9rem 0; }
+            .pub-item .pub-thumb { width: 100%; height: auto; aspect-ratio: 520 / 340; }
+            .pub-item .pub-thumb img { object-position: center; }
+            .pub-item .pub-body h3 { font-size: 1rem; line-height: 1.45; }
+            .pub-item .pub-body .pub-desc { font-size: .88rem; }
             .hero-banner .cover-img img { height: auto; min-height: 340px; max-height: 440px; }
             .hero-banner .hero-overlay { padding: 1rem 0; }
             .hero-banner .hero-overlay .container { padding: 0 .8rem; }
             .container { padding: 1.5rem .9rem 2rem; }
-            .photo-gallery { gap: .35rem; }
+            .photo-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+            .photo-gallery .photo-card { width: 100%; height: auto; aspect-ratio: 3 / 4; margin-top: 0; }
         }
 
         @media (prefers-reduced-motion: reduce) {
@@ -738,7 +732,6 @@
         <div class="pub-thumb"><img class="thumb-art" src="图标/geobenchmark.jpg" alt="World map of GeoBenchmark evaluation slices" width="520" height="340" loading="lazy" decoding="async"></div>
         <div class="pub-body">
             <h3>GeoBenchmark: Silent Errors in LLM-Generated Geospatial Code</h3>
-            <div class="pub-meta">2026</div>
             <p class="pub-desc">A benchmark and verification framework that exposes silent errors in geospatial code and repairs them with GeoGuard, an oracle-free checker.</p>
             <div class="tags"><span class="tag">Benchmark</span><span class="tag">Code Generation</span><span class="tag">Geospatial</span><span class="tag">Evaluation</span></div>
         </div>
@@ -748,7 +741,6 @@
         <div class="pub-thumb"><img class="thumb-art" src="图标/ijgis.jpg" alt="IJGIS reproducibility figures including the repair Sankey, estimate intervals and star distribution" width="520" height="340" loading="lazy" decoding="async"></div>
         <div class="pub-body">
             <h3>IJGIS Reproducibility: Open Data and FAIR Policy</h3>
-            <div class="pub-meta">2026</div>
             <p class="pub-desc">An execution audit of 351 IJGIS papers published under the Open Data and FAIR policy.</p>
             <div class="tags"><span class="tag">Reproducibility</span><span class="tag">Open Data</span><span class="tag">FAIR</span><span class="tag">GIScience</span></div>
         </div>
@@ -758,7 +750,6 @@
         <div class="pub-thumb"><img src="图标/onelook.jpg" alt="One Look One Page English poster with the headline Every look, one page" width="520" height="340" loading="lazy" decoding="async"></div>
         <div class="pub-body">
             <h3>One Look One Page: A Makeup Journal</h3>
-            <div class="pub-meta">2026</div>
             <p class="pub-desc">A makeup journal first made for a friend who plans carefully and records every look and every product.</p>
             <div class="tags"><span class="tag">PWA</span><span class="tag">Product Design</span><span class="tag">Frontend</span></div>
         </div>
@@ -768,7 +759,6 @@
         <div class="pub-thumb"><img src="图标/pawdays.jpg" alt="PawDays landscape poster with phone screens and the headline Keep the days that matter close" width="520" height="340" loading="lazy" decoding="async"></div>
         <div class="pub-body">
             <h3>PawDays: A Little Calendar</h3>
-            <div class="pub-meta">2026</div>
             <p class="pub-desc">A warm, local-first calendar PWA for birthdays, trips and the ordinary days in between — offline, in four languages, no account needed.</p>
             <div class="tags"><span class="tag">PWA</span><span class="tag">Calendar</span><span class="tag">Frontend</span><span class="tag">Local-First</span></div>
         </div>
@@ -778,7 +768,6 @@
         <div class="pub-thumb"><img class="thumb-art" src="图标/unet-water.jpg" alt="Sentinel-2 image and U-Net predicted water mask" width="520" height="340" loading="lazy" decoding="async"></div>
         <div class="pub-body">
             <h3>Multimodal Water-Body Semantic Segmentation with U-Net</h3>
-            <div class="pub-meta">2026</div>
             <p class="pub-desc">Sentinel-2 water-body segmentation with spectral input ablations and a U-Net backbone.</p>
             <div class="tags"><span class="tag">U-Net</span><span class="tag">Semantic Segmentation</span><span class="tag">Remote Sensing</span><span class="tag">Multimodal</span></div>
         </div>
@@ -788,7 +777,6 @@
         <div class="pub-thumb"><img class="thumb-art" src="图标/rice-yield.jpg" alt="Rice yield surface concept: terrain mesh colored by predicted yield with rice plants" width="520" height="340" loading="lazy" decoding="async"></div>
         <div class="pub-body">
             <h3>Rice Yield Prediction Using High-Precision Surface Modeling &amp; AI</h3>
-            <div class="pub-meta">2023</div>
             <p class="pub-desc">Rice yield prediction with high-precision surface modeling and machine learning.</p>
             <div class="tags"><span class="tag">Random Forest</span><span class="tag">Spatial Analysis</span><span class="tag">Python</span><span class="tag">Moran's I</span></div>
         </div>
